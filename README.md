@@ -5,7 +5,16 @@
 - The apps are created with Django-admin version 5.0.2, with python version 3.10
 - The database is Postgis
 
-## Running Locally
+## Running locally
+
+1. Get Python 3.12
+      1. Install python from (https://www.python.org/downloads/release/python-3127/)
+      2. Create virtualenv `<python path>\pyhon -m venv env`
+      3. Install dependencies `pip install -r requirements.txt`
+      4. Create database `python manage.py migrate`      
+      6. Run application `python manage.py runserver`
+         
+## Running with Docker
 
 1. Get Docker running
    1. Install docker cli from (https://www.docker.com/)
